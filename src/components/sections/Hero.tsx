@@ -8,7 +8,7 @@ const heroText = {
     badge: "Fliesenarbeiten · Badsanierung · Renovierung",
     title: "Fliesenarbeiten mit Präzision und Vertrauen.",
     subtitle:
-      "Badsanierung, Böden, Terrassen und mehr – zuverlässig im Raum Deutschland. Wir sprechen Deutsch und Englisch.",
+      "Badsanierung, Böden, Terrassen und mehr – zuverlässig im Raum Deutschland. Wir sprechen Deutsch, Englisch, Albanisch und Mazedonisch.",
     primaryCta: "Kostenlose Beratung anfragen",
     secondaryCta: "Direkt anrufen",
     helper: "Termine auch abends und am Wochenende möglich.",
@@ -17,7 +17,7 @@ const heroText = {
     badge: "Tile Work · Bathroom Renovation · Renovations",
     title: "Tile Work with Precision and Trust.",
     subtitle:
-      "Bathroom renovation, floors, terraces and more – reliable throughout Germany. We speak German and English.",
+      "Bathroom renovation, floors, terraces and more – reliable throughout Germany. We speak German, English, Albanian and Macedonian.",
     primaryCta: "Request Free Consultation",
     secondaryCta: "Call Directly",
     helper: "Appointments available in the evenings and on weekends.",

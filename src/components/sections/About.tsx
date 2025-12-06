@@ -53,12 +53,10 @@ export function About({ lang }: AboutProps) {
               </h3>
               <p className="mt-2 text-sm text-slate-200">
                 {lang === "de"
-                  ? "Wir sprechen Deutsch und Albanisch – ideal für zweisprachige Haushalte."
-                  : "We speak German and English – ideal for bilingual households."}
+                  ? "Wir sprechen Deutsch, Englisch, Albanisch und Mazedonisch – ideal für mehrsprachige Haushalte."
+                  : "We speak German, English, Albanian, and Macedonian – ideal for multilingual households."}
               </p>
             </div>
-
-            
           </div>
         </div>
       </div>

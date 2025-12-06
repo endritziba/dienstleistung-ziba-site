@@ -62,10 +62,7 @@ export function Contact({ lang }: ContactProps) {
   }
 
   return (
-    <section
-      id="contact"
-      className="border-b border-slate-800/60 bg-slate-950"
-    >
+    <section id="contact" className="border-b border-slate-800/60 bg-slate-950">
       <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <div className="grid gap-10 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.9fr)] md:items-start">
           {/* Form */}
@@ -201,10 +198,21 @@ export function Contact({ lang }: ContactProps) {
                 </p>
                 <p>
                   <span className="block text-xs text-slate-400">Address</span>
-                  <a
-                    className="text-sm font-semibold text-amber-300 hover:text-amber-200 cursor-default"
-                  >
+                  <a className="text-sm font-semibold text-amber-300 hover:text-amber-200 cursor-default">
                     78239 Rielasingen-Worblingen, Germany
+                  </a>
+                </p>
+                <p>
+                  <span className="block text-xs text-slate-400">
+                    Instagram
+                  </span>
+                  <a
+                    href="https://www.instagram.com/Dienstleistung.Ziba"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm font-semibold text-amber-300 hover:text-amber-200"
+                  >
+                    @Dienstleistung.Ziba
                   </a>
                 </p>
               </div>
@@ -229,7 +237,8 @@ export function Contact({ lang }: ContactProps) {
                 </p>
               ) : (
                 <p>
-                  Reach us fastest by phone or WhatsApp. Feel free to send photos directly.
+                  Reach us fastest by phone or WhatsApp. Feel free to send
+                  photos directly.
                 </p>
               )}
             </div>
